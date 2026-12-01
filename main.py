@@ -11,4 +11,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Entry for the make.fun bounty: Donut Duel: The 1 kg High-Protein Recipe
+# Entry for the make.fun bounty: Donut Duel: The 1 kg High-Protein Recipe (final)
